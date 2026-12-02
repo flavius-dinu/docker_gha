@@ -1,0 +1,33 @@
+# VCS
+.git
+.gitignore
+.github
+
+# Python artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Dev/test only
+tests/
+requirements-dev.txt
+
+# Docker
+Dockerfile*
+.dockerignore
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets
+.env
+.env.*
